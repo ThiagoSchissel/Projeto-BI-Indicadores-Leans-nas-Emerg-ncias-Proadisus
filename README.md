@@ -1,4 +1,4 @@
-# Projeto-BI-Indicadores-Leans-nas-Emerg-ncias-Proadisus
+# Projeto-BI-Indicadores-Leans-nas-Emergências-Proadisus
 Projeto BI: Indicadores Leans na Emergência 🏥
 Repositório contendo a arquitetura de dados desenvolvida para o monitoramento de indicadores hospitalares em tempo real. O projeto integra dados do ERP Soul MV (Oracle) em um Data Warehouse local (PostgreSQL) para visualização no Power BI.
 
